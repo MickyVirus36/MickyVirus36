@@ -1,70 +1,97 @@
-
-<h1 align="center">Micky</h1>
+<h1 align="center">Micky Virus</h1>
 <p align="center">
 Cybersecurity • Ethical Hacking • Red ↔ Blue • CTFs
 </p>
 
 ---
 
+## 💻 Terminal
+
+```bash
+$ whoami
+micky_virus
+
+$ id
+uid=1337(micky) gid=1337(cybersec) groups=redteam,blueteam,soc,ctf
+
+$ uname -a
+Linux | Networking | Detection | Exploitation | Learning Mode: ON
+
+$ echo $PHILOSOPHY
+"Understand the system. Break it ethically. Detect it correctly."
+````
+
+---
+
 ## 🧠 About Me
 
-I’m a **Computer Science student** focused on **cybersecurity and ethical hacking**.  
-I learn security by attacking and defending systems *ethically*, then digging into **why things work or break** — networks, processes, logs, and memory.
+I’m a **Computer Science student** focused on **cybersecurity and ethical hacking**.
 
-I don’t rely on magic tools.  
-I rely on **fundamentals + labs + repetition**.
+I learn security by **attacking and defending systems ethically**, then digging into
+**why things work or break** — packets, processes, logs, and memory.
+
+I don’t chase tools.
+I chase **understanding**.
+
+Fundamentals → Labs → Repetition.
 
 ---
 
 ## 🔴 Red Team
 
 **Focus**
-- Reconnaissance & Enumeration
-- Network-based attacks (lab environments)
-- Understanding attack paths
-- Exploit behavior (not exploit hoarding)
+
+* Reconnaissance & Enumeration
+* Network-based attacks *(lab environments only)*
+* Understanding attack paths
+* Exploit behavior (not exploit hoarding)
 
 **Skills**
-- TCP/IP, DNS, HTTP, FTP
-- Service enumeration
-- Credential exposure analysis
-- Malware behavior (basic)
+
+* TCP/IP, DNS, HTTP, FTP
+* Service & protocol enumeration
+* Credential exposure analysis
+* Malware behavior *(basic)*
 
 **Tools**
-- Nmap
-- Burp Suite
-- Metasploit *(lab only)*
-- Netcat
-- Gobuster / FFUF
+
+* Nmap
+* Burp Suite
+* Metasploit *(lab only)*
+* Netcat
+* Gobuster / FFUF
 
 ---
 
 ## 🔵 Blue Team / SOC
 
 **Focus**
-- Detection & Visibility
-- Log analysis
-- Threat indicators
-- Understanding attacker behavior
+
+* Detection & visibility
+* Log and alert analysis
+* Threat indicators
+* Understanding attacker behavior
 
 **Skills**
-- SIEM fundamentals
-- Alert analysis
-- Network traffic inspection
-- Malware indicators (IOCs)
+
+* SIEM fundamentals
+* Network traffic inspection
+* Malware indicators (IOCs)
+* Linux & Windows log analysis
 
 **Tools**
-- Splunk
-- Wireshark
-- YARA
-- Sysinternals (basic)
-- Linux logs & processes
+
+* Splunk
+* Wireshark
+* YARA
+* Sysinternals *(basic)*
+* Linux process & log utilities
 
 ---
 
 ## 🚩 CTF Write-ups Index
 
-> Write-ups focus on **learning**, not copy-paste exploits.
+> Write-ups focus on **methodology**, not copy-paste exploits.
 
 ```text
 📁 ctf-writeups/
@@ -81,9 +108,9 @@ I rely on **fundamentals + labs + repetition**.
 │   ├── web-basics.md
 │   ├── networking-challenges.md
 │   └── malware-basics.md
-````
+```
 
-*(Write-ups include: attack surface → why it worked → how to detect → mitigation)*
+*(Each write-up covers: attack surface → why it worked → detection → mitigation)*
 
 ---
 
@@ -103,29 +130,33 @@ I rely on **fundamentals + labs + repetition**.
 **Security**
 
 * Networking fundamentals
-* Malware analysis (basic)
-* Detection engineering (intro)
+* Malware analysis *(basic)*
+* Detection engineering *(intro)*
 * YARA rule writing
 
 ---
 
 ## 📌 Current Focus
 
-* Strengthening **networking fundamentals**
-* Understanding **Linux internals**
-* Writing **accurate YARA rules**
-* Improving **CTF methodology**
-* Bridging **Red Team → Blue Team detection**
+```text
+→ Strengthening networking fundamentals
+→ Understanding Linux internals & processes
+→ Writing accurate YARA rules
+→ Improving CTF methodology
+→ Bridging Red Team attacks → Blue Team detection
+```
 
 ---
 
 ## 🎯 2026 Objectives
 
-* Solid mastery of networking & OS internals
-* Confident in common attack paths
-* Strong SOC / detection fundamentals
-* Advanced CTFs & real-world simulations
-* Build security projects worth reviewing
+```text
+[ ] Master networking & OS internals
+[ ] Confident with common attack paths
+[ ] Strong SOC / detection fundamentals
+[ ] Advanced CTFs & real-world simulations
+[ ] Build security projects worth reviewing
+```
 
 ---
 
@@ -137,7 +168,7 @@ All security work is performed **legally and ethically** on:
 * Lab environments
 * Systems I own or have explicit permission to test
 
-> Tools don’t make hackers.
-> Understanding does.
-
+```bash
+$ exit
+Understanding > Tools
 ```
